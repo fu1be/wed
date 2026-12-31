@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casino Royal Night — приглашение</title>
+<meta name="claude:search" content="Приглашение на вечеринку в стиле казино: длинная мобильная страница в бордовых тонах с картами, фишками, календарём и колесом программы вечера.">
+<style>
+@font-face{font-family:Gothic;src:url(img/gothic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Script;src:url(img/script-cyr.woff2) format("woff2");unicode-range:U+0400-04FF}
+@font-face{font-family:Script;src:url(img/script-lat.woff2) format("woff2");unicode-range:U+0000-00FF}
+@font-face{font-family:Bebas;src:url(img/bebas.woff2) format("woff2")}
+:root{--u:calc(min(100vw,480px)/940);color-scheme:dark}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#1c0706;color:#f7ece8;font-family:Gothic,"Century Gothic",sans-serif}
+main{width:calc(var(--u)*940);margin:0 auto;background:#431210;overflow:hidden}
+.s{position:relative}.a{position:absolute;display:block}.arch>.t{z-index:1}
+.t{position:absolute;white-space:nowrap;line-height:1;transform:translate(-50%,-50%) rotate(var(--r,0deg))}
+.h{-webkit-text-stroke:.03em currentColor}.sc{font-family:Script,cursive;-webkit-text-stroke:.012em currentColor}.dark{color:#3b1a18}
+.fade{-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+.chip{transform:rotate(var(--r));filter:drop-shadow(0 calc(var(--u)*8) calc(var(--u)*14) #0007)}
+.arch{overflow:hidden;border-radius:calc(var(--u)*466)}
+.rule{height:max(1px,calc(var(--u)*4));background:#b98d88}
+.btn{display:flex;align-items:center;justify-content:center;border:max(1px,calc(var(--u)*3)) solid #3b1a18;border-radius:99px;color:#3b1a18;text-decoration:none;transform:rotate(3.5deg)}
+.spin{animation:spin 24s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.hub{clip-path:circle(9.7% at 50% 50%)}
+.deal{position:absolute;inset:0;pointer-events:none;will-change:transform;transform:translate(calc(var(--u)*var(--d,0)*var(--x)),calc(var(--u)*var(--d,0)*70)) rotate(calc(var(--d,0)*var(--a)))}
+.deal .btn{pointer-events:auto}
+.left{--x:-70;--a:-7deg;transform-origin:27% calc(var(--u)*930);z-index:1}.right{--x:60;--a:7deg;transform-origin:72% calc(var(--u)*950)}
+@media (prefers-reduced-motion:reduce){.spin{animation:none}.deal{transform:none}}
+.shade{background:linear-gradient(#14040499,#14040459 34%,#14040440 55%,#14040480 66%,#14040433 76%,transparent)}
+.hero .t{text-shadow:0 0 calc(var(--u)*18) #000c}.hero svg{filter:drop-shadow(0 0 calc(var(--u)*16) #000a)}
+.btn:active{background:#3b1a18;color:#f7ece8}.btn:focus-visible{outline:2px solid #8c2019;outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+<section class="s hero" style="height:calc(var(--u)*3568.0)"><img class="a fade" src="img/table.webp" alt="" style="left:calc(var(--u)*-214.0);top:calc(var(--u)*0.0);width:calc(var(--u)*1230.0);">
+<div class="a shade" style="left:0;top:0;width:100%;height:calc(var(--u)*1660.0)"></div><div class="t " style="left:calc(var(--u)*316.0);top:calc(var(--u)*134.0);font-size:calc(var(--u)*55.0);letter-spacing:0em;">27.11</div>
+<div class="t " style="left:calc(var(--u)*466.0);top:calc(var(--u)*134.0);font-size:calc(var(--u)*55.0);letter-spacing:0em;">•</div>
+<div class="t " style="left:calc(var(--u)*625.0);top:calc(var(--u)*134.0);font-size:calc(var(--u)*55.0);letter-spacing:0em;">18:00</div>
+<div class="t " style="left:calc(var(--u)*470.0);top:calc(var(--u)*188.0);font-size:calc(var(--u)*32.0);letter-spacing:0em;">ул. Пушкинская, 25</div>
+<svg class="a" style="left:calc(var(--u)*190.0);top:calc(var(--u)*240.0);width:calc(var(--u)*560.0)" viewBox="0 0 560 320" aria-label="Casino"><text x="0" y="312" font-family="Bebas" font-size="432" textLength="560" lengthAdjust="spacingAndGlyphs" fill="#f7ece8">CASINO</text></svg><div class="t sc" style="left:calc(var(--u)*102.0);top:calc(var(--u)*398.0);font-size:calc(var(--u)*92.0);letter-spacing:0em;">Night</div>
+<div class="t sc" style="left:calc(var(--u)*836.0);top:calc(var(--u)*398.0);font-size:calc(var(--u)*92.0);letter-spacing:0em;">Royal</div>
+<img class="a " src="img/dice.webp" alt="Игральные кости" style="left:calc(var(--u)*298.0);top:calc(var(--u)*662.0);width:calc(var(--u)*340.0);">
+<div class="t " style="left:calc(var(--u)*470.0);top:calc(var(--u)*1052.0);font-size:calc(var(--u)*40.8);letter-spacing:0em;">Приглашаю разделить со мной эти</div>
+<div class="t " style="left:calc(var(--u)*470.0);top:calc(var(--u)*1088.0);font-size:calc(var(--u)*40.8);letter-spacing:0em;">особенные выходные, где каждый</div>
+<div class="t " style="left:calc(var(--u)*470.0);top:calc(var(--u)*1124.0);font-size:calc(var(--u)*40.8);letter-spacing:0em;">сорвёт свой маленький джекпот!</div>
+<img class="a chip" src="img/chip.webp" alt="" style="left:calc(var(--u)*-110.0);top:calc(var(--u)*1262.0);width:calc(var(--u)*345.0);--r:-12deg">
+<img class="a chip" src="img/chip.webp" alt="" style="left:calc(var(--u)*165.0);top:calc(var(--u)*1248.0);width:calc(var(--u)*345.0);--r:0deg">
+<img class="a chip" src="img/chip.webp" alt="" style="left:calc(var(--u)*440.0);top:calc(var(--u)*1248.0);width:calc(var(--u)*345.0);--r:0deg">
+<img class="a chip" src="img/chip.webp" alt="" style="left:calc(var(--u)*718.0);top:calc(var(--u)*1262.0);width:calc(var(--u)*345.0);--r:16deg">
+<div class="t h" style="left:calc(var(--u)*470.0);top:calc(var(--u)*1818.0);font-size:calc(var(--u)*80.6);letter-spacing:0em;">ГОВОРЯТ, ЧТО УДАЧА</div>
+<div class="t h" style="left:calc(var(--u)*470.0);top:calc(var(--u)*1895.0);font-size:calc(var(--u)*83.4);letter-spacing:0em;">ЛЮБИТ СМЕЛЫХ</div>
+<div class="t " style="left:calc(var(--u)*470.0);top:calc(var(--u)*2012.0);font-size:calc(var(--u)*36.7);letter-spacing:0em;">Поэтому в честь своего 30-летия я решила</div>
+<div class="t " style="left:calc(var(--u)*470.0);top:calc(var(--u)*2063.0);font-size:calc(var(--u)*36.7);letter-spacing:0em;">поставить всё на прекрасную компанию,</div>
+<div class="t " style="left:calc(var(--u)*470.0);top:calc(var(--u)*2114.0);font-size:calc(var(--u)*36.7);letter-spacing:0em;">яркие эмоции и воспоминания, которые</div>
+<div class="t " style="left:calc(var(--u)*470.0);top:calc(var(--u)*2165.0);font-size:calc(var(--u)*36.7);letter-spacing:0em;">останутся с нами надолго.</div>
+<div class="a arch" style="left:calc(var(--u)*4.0);top:calc(var(--u)*2298.0);width:calc(var(--u)*932.0);height:calc(var(--u)*1244.0)"><img class="a " src="img/cocktail.webp" alt="Коктейль в руке" style="left:calc(var(--u)*-11.0);top:calc(var(--u)*-78.0);width:calc(var(--u)*952.0);">
+<div class="t sc" style="left:calc(var(--u)*710.0);top:calc(var(--u)*662.0);font-size:calc(var(--u)*82.0);letter-spacing:0em;">Birthday</div>
+<div class="t sc" style="left:calc(var(--u)*710.0);top:calc(var(--u)*732.0);font-size:calc(var(--u)*82.0);letter-spacing:0em;">party</div>
+</div></section>
+<section class="s" style="height:calc(var(--u)*3568.0)"><div class="t sc" style="left:calc(var(--u)*470.0);top:calc(var(--u)*94.0);font-size:calc(var(--u)*72.0);letter-spacing:0em;">Ноябрь</div>
+<i class="a rule" style="left:calc(var(--u)*12.0);top:calc(var(--u)*143.0);width:calc(var(--u)*906.0)"></i><i class="a rule" style="left:calc(var(--u)*12.0);top:calc(var(--u)*222.0);width:calc(var(--u)*906.0)"></i><div class="t " style="left:calc(var(--u)*76.0);top:calc(var(--u)*183.0);font-size:calc(var(--u)*36.0);letter-spacing:0em;">ПН</div>
+<div class="t " style="left:calc(var(--u)*207.0);top:calc(var(--u)*183.0);font-size:calc(var(--u)*36.0);letter-spacing:0em;">ВТ</div>
+<div class="t " style="left:calc(var(--u)*337.0);top:calc(var(--u)*183.0);font-size:calc(var(--u)*36.0);letter-spacing:0em;">СР</div>
+<div class="t " style="left:calc(var(--u)*464.0);top:calc(var(--u)*183.0);font-size:calc(var(--u)*36.0);letter-spacing:0em;">ЧТ</div>
+<div class="t " style="left:calc(var(--u)*593.0);top:calc(var(--u)*183.0);font-size:calc(var(--u)*36.0);letter-spacing:0em;">ПТ</div>
+<div class="t " style="left:calc(var(--u)*724.0);top:calc(var(--u)*183.0);font-size:calc(var(--u)*36.0);letter-spacing:0em;">СБ</div>
+<div class="t " style="left:calc(var(--u)*853.0);top:calc(var(--u)*183.0);font-size:calc(var(--u)*36.0);letter-spacing:0em;">ВС</div>
+<svg class="a" style="left:calc(var(--u)*667.0);top:calc(var(--u)*214.0);width:calc(var(--u)*114.0)" viewBox="0 0 100 118"><path fill="#8c2019" d="M50 0C60 24 100 42 100 72c0 27-30 36-46 19 1 12 6 21 13 27H33c7-6 12-15 13-27C30 108 0 99 0 72 0 42 40 24 50 0Z"/></svg><div class="t " style="left:calc(var(--u)*76.0);top:calc(var(--u)*278.0);font-size:calc(var(--u)*36.0);letter-spacing:0em;">22</div>
+<div class="t " style="left:calc(var(--u)*207.0);top:calc(var(--u)*278.0);font-size:calc(var(--u)*36.0);letter-spacing:0em;">23</div>
+<div class="t " style="left:calc(var(--u)*337.0);top:calc(var(--u)*278.0);font-size:calc(var(--u)*36.0);letter-spacing:0em;">24</div>
+<div class="t " style="left:calc(var(--u)*464.0);top:calc(var(--u)*278.0);font-size:calc(var(--u)*36.0);letter-spacing:0em;">25</div>
+<div class="t " style="left:calc(var(--u)*593.0);top:calc(var(--u)*278.0);font-size:calc(var(--u)*36.0);letter-spacing:0em;">26</div>
+<div class="t " style="left:calc(var(--u)*724.0);top:calc(var(--u)*278.0);font-size:calc(var(--u)*36.0);letter-spacing:0em;">27</div>
+<div class="t " style="left:calc(var(--u)*853.0);top:calc(var(--u)*278.0);font-size:calc(var(--u)*36.0);letter-spacing:0em;">28</div>
+<div class="t h" style="left:calc(var(--u)*470.0);top:calc(var(--u)*495.0);font-size:calc(var(--u)*79.6);letter-spacing:0em;">МЕСТО ВСТРЕЧИ</div>
+<div class="deal right"><img class="a " src="img/card.webp" alt="" style="left:calc(var(--u)*468.0);top:calc(var(--u)*650.0);width:calc(var(--u)*420.0);transform:rotate(3.5deg)">
+<div class="t dark" style="left:calc(var(--u)*682.0);top:calc(var(--u)*757.0);font-size:calc(var(--u)*40.6);letter-spacing:0em;">Время сбора</div>
+<div class="t dark" style="left:calc(var(--u)*682.0);top:calc(var(--u)*803.0);font-size:calc(var(--u)*40.0);letter-spacing:0em;">18:00</div>
+<div class="t dark" style="left:calc(var(--u)*672.0);top:calc(var(--u)*896.0);font-size:calc(var(--u)*33.6);letter-spacing:0em;">Ресторан Pinot Noir,</div>
+<div class="t dark" style="left:calc(var(--u)*672.0);top:calc(var(--u)*938.0);font-size:calc(var(--u)*33.6);letter-spacing:0em;">ул. Пушкинская, 25,</div>
+<div class="t dark" style="left:calc(var(--u)*672.0);top:calc(var(--u)*980.0);font-size:calc(var(--u)*33.6);letter-spacing:0em;">Ростов-на-Дону</div>
+<a class="a btn" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=Pinot%20Noir%2C%20%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83%2C%20%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%2C%2025" style="left:calc(var(--u)*510.0);top:calc(var(--u)*1068.0);width:calc(var(--u)*294.0);height:calc(var(--u)*76.0);font-size:calc(var(--u)*28.0)">КАК ДОБРАТЬСЯ</a></div><div class="deal left"><img class="a " src="img/ace.webp" alt="Туз червей" style="left:calc(var(--u)*14.0);top:calc(var(--u)*608.0);width:calc(var(--u)*488.0);">
+<div class="t sc dark" style="left:calc(var(--u)*228.0);top:calc(var(--u)*1078.0);font-size:calc(var(--u)*80.0);letter-spacing:0em;--r:-9deg">Жду вас</div>
+</div><div class="t h" style="left:calc(var(--u)*470.0);top:calc(var(--u)*1435.0);font-size:calc(var(--u)*83.2);letter-spacing:0em;">ДРЕСС-КОД</div>
+<div class="t " style="left:calc(var(--u)*470.0);top:calc(var(--u)*1540.0);font-size:calc(var(--u)*36.7);letter-spacing:0em;">В эту ночь каждый из вас — главный</div>
+<div class="t " style="left:calc(var(--u)*470.0);top:calc(var(--u)*1590.0);font-size:calc(var(--u)*36.7);letter-spacing:0em;">герой фильма о роскошной жизни.</div>
+<img class="a " src="img/suits.webp" alt="Пики, бубны, трефы, черви" style="left:calc(var(--u)*88.0);top:calc(var(--u)*1703.0);width:calc(var(--u)*770.0);">
+<div class="t h" style="left:calc(var(--u)*470.0);top:calc(var(--u)*2105.0);font-size:calc(var(--u)*79.2);letter-spacing:0em;">ЧТО НАС ЖДЁТ:</div>
+<img class="a spin" src="img/wheel.webp" alt="Вкусные напитки, праздничный ужин, развлечения и казино, танцы до последнего игрока, уютный дом с баней, розыгрыши и подарки" style="left:calc(var(--u)*12.0);top:calc(var(--u)*2222.0);width:calc(var(--u)*914.0);">
+<img class="a hub" src="img/wheel.webp" alt="" style="left:calc(var(--u)*12.0);top:calc(var(--u)*2222.0);width:calc(var(--u)*914.0);">
+<div class="t h" style="left:calc(var(--u)*470.0);top:calc(var(--u)*3322.0);font-size:calc(var(--u)*79.3);letter-spacing:0em;">ДО ВСТРЕЧИ ЗА</div>
+<div class="t h" style="left:calc(var(--u)*470.0);top:calc(var(--u)*3390.0);font-size:calc(var(--u)*81.1);letter-spacing:0em;">ИГРОВЫМ СТОЛОМ!</div>
+<div class="t " style="left:calc(var(--u)*470.0);top:calc(var(--u)*3478.0);font-size:calc(var(--u)*37.7);letter-spacing:0em;">Пожалуйста, подтвердите</div>
+<div class="t " style="left:calc(var(--u)*470.0);top:calc(var(--u)*3518.0);font-size:calc(var(--u)*37.7);letter-spacing:0em;">свое присутствие</div>
+</section>
+</main>
+<script>
+const deals=[...document.querySelectorAll('.deal')],sec=deals[0].parentElement;
+let queued=false;
+function move(){queued=false;const u=sec.offsetWidth/940,c=sec.getBoundingClientRect().top+930*u;
+const d=Math.max(0,Math.min(1,(c-innerHeight/2)/(innerHeight*.6)));
+deals.forEach(e=>e.style.setProperty('--d',d.toFixed(3)))}
+function ask(){if(!queued){queued=true;requestAnimationFrame(move)}}
+addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);move();
+</script>
+</body>
+</html>
